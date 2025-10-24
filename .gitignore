@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+
+# Logs
+*.log
+
+# IDE/Editor
+.vscode/
+*.code-workspace
+.idea/
+
+# Flask/Cache
+instance/
+.cache/
+
+# Byte-compiled / optimized / DLL files
+build/
+dist/
+
+# Node (if any frontend assets)
+node_modules/
+
+# Sensitive env files
+.env
+
+# MyPy cache
+.mypy_cache/
